@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#ff7eb6">
+<title>Happy Birthday Fiza Jaan ❤️</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=Great+Vibes&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--pink:#ff72ad;--deep:#9b3d83;--gold:#f7d78a;--ink:#4d2850}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;min-height:100vh;font-family:Poppins,sans-serif;color:#fff;background:radial-gradient(circle at 15% 15%,#ffd4e7 0,transparent 30%),radial-gradient(circle at 85% 20%,#d9c2ff 0,transparent 34%),linear-gradient(135deg,#ff8fbd,#a76bd1 58%,#654c9e);overflow-x:hidden}
+button{font:inherit;cursor:pointer}
+#hearts{position:fixed;inset:0;pointer-events:none;overflow:hidden;z-index:0}
+.float-heart{position:absolute;bottom:-70px;color:#fff8;font-size:22px;animation:rise linear forwards;text-shadow:0 0 14px #fff}
+@keyframes rise{to{transform:translateY(-115vh) rotate(35deg);opacity:0}}
+.wrap{position:relative;z-index:1;width:min(920px,92%);margin:auto;padding:26px 0 45px}
+.glass{background:#ffffff20;border:1px solid #ffffff55;box-shadow:0 18px 60px #4b1c5b35;backdrop-filter:blur(16px);border-radius:28px}
+.hero{text-align:center;padding:34px 20px 30px}
+.eyebrow{letter-spacing:5px;text-transform:uppercase;font-size:11px;color:#fffbdc}
+h1{font:clamp(48px,10vw,86px) 'Great Vibes',cursive;margin:10px 0 0;text-shadow:0 5px 25px #702d7544}
+.hero p{max-width:620px;margin:12px auto;color:#fff8f4;line-height:1.8;font-size:14px}
+.gold-line{width:90px;height:2px;margin:20px auto;background:linear-gradient(90deg,transparent,var(--gold),transparent)}
+.btn{border:0;border-radius:999px;padding:13px 24px;background:linear-gradient(120deg,#fff1b9,#f5c66e);color:#713c69;font-weight:700;box-shadow:0 8px 22px #5b285544;transition:.2s}
+.btn:hover{transform:translateY(-2px);filter:brightness(1.04)}
+.btn.secondary{background:#ffffff20;color:#fff;border:1px solid #ffffff80;box-shadow:none}
+section{margin-top:22px;padding:28px 24px;text-align:center}
+.section-title{font:34px 'DM Serif Display',serif;margin:0 0 12px;color:#fff8df}
+.message{line-height:1.9;font-size:14px;color:#fffafc;max-width:680px;margin:0 auto}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:13px;margin-top:22px}
+.card{padding:19px 14px;border-radius:20px;background:#ffffff20;border:1px solid #ffffff55}
+.card .emoji{font-size:30px}
+.card h3{font-size:14px;margin:9px 0 5px;color:#fff2c6}
+.card p{font-size:12px;line-height:1.7;margin:0;color:#fff}
+.cake{font-size:76px;filter:drop-shadow(0 12px 12px #54285b55);margin:8px}
+.gift{font-size:76px;display:inline-block;transition:.5s}
+.gift.open{transform:rotate(12deg) scale(1.2)}
+.reveal{display:none;margin:14px auto 0;max-width:540px;padding:18px;border-radius:18px;background:#ffffff24;line-height:1.8}
+.reveal.show{display:block;animation:pop .5s ease}
+@keyframes pop{from{opacity:0;transform:scale(.85)}to{opacity:1;transform:scale(1)}}
+.prayer{font:26px 'DM Serif Display',serif;color:#fff1c4;line-height:1.7}
+.signature{padding:25px 10px 5px;text-align:center;color:#fff9;font-size:11px;letter-spacing:2px}
+.signature strong{display:block;color:#fff4d1;font-size:13px;letter-spacing:1px;margin-top:8px}
+.heart-mark{display:inline-grid;place-items:center;width:68px;height:68px;margin:18px auto 0;background:#fff2;border:1px solid #ffffff80;border-radius:50%;font-weight:700;color:#fff1c7;box-shadow:0 0 35px #ffd5e8aa}
+.sparkle{position:fixed;pointer-events:none;z-index:4;font-size:18px;animation:spark .8s ease-out forwards}
+@keyframes spark{to{transform:translate(var(--x),var(--y)) scale(0);opacity:0}}
+#intro{position:fixed;inset:0;z-index:10;display:grid;place-items:center;padding:20px;background:linear-gradient(135deg,#ff8fbd,#9d6acb)}
+.intro-box{max-width:520px;width:100%;padding:38px 25px;text-align:center}
+.intro-box .big-heart{font-size:64px;animation:pulse 1.4s infinite}
+@keyframes pulse{50%{transform:scale(1.13)}}
+.intro-box h2{font:clamp(42px,9vw,64px) 'Great Vibes',cursive;margin:8px 0}
+.intro-box p{font-size:13px;line-height:1.8;color:#fff9}
+.hidden{display:none!important}
+@media(max-width:650px){.cards{grid-template-columns:1fr}.hero{padding:30px 15px}.wrap{width:94%}section{padding:25px 17px}.section-title{font-size:29px}}
+</style>
+</head>
+<body>
+<div id="hearts"></div>
+<div id="intro">
+  <div class="intro-box glass">
+    <div class="big-heart">💗</div>
+    <div class="eyebrow">A little surprise for someone special</div>
+    <h2>Fiza Jaan</h2>
+    <p>A beautiful little birthday world has been created just for you. Tap below to open your surprise.</p>
+    <button class="btn" onclick="openSurprise()">Open Your Surprise ✨</button>
+  </div>
+</div>
+
+<main class="wrap">
+  <header class="hero glass">
+    <div class="eyebrow">A day as lovely as you</div>
+    <h1>Happy Birthday<br>Fiza Jaan</h1>
+    <div class="gold-line"></div>
+    <p>Today is all about celebrating you — your smile, your kindness, and the happiness you bring into the world. May your new year be filled with beautiful moments. ❤️</p>
+    <div class="heart-mark">A ♥ F</div>
+  </header>
+
+  <section class="glass">
+    <h2 class="section-title">A Message For You</h2>
+    <p class="message">Dear Fiza Jaan, may your life always shine brighter than the stars. May every dream find its way to you, every difficult road lead to something beautiful, and every day give you a reason to smile. You deserve happiness, peace, success, and endless love. Keep smiling and keep shining. 💖</p>
+    <div class="cards">
+      <div class="card"><div class="emoji">🌸</div><h3>Beautiful Days</h3><p>May every morning bring fresh hope and every evening bring peace.</p></div>
+      <div class="card"><div class="emoji">✨</div><h3>Big Dreams</h3><p>May you achieve everything your heart wishes for.</p></div>
+      <div class="card"><div class="emoji">💝</div><h3>Endless Smiles</h3><p>May your smile stay bright through every season of life.</p></div>
+    </div>
+  </section>
+
+  <section class="glass">
+    <h2 class="section-title">Time To Make A Wish</h2>
+    <div class="cake">🎂</div>
+    <p class="message">Close your eyes, make a beautiful wish, and let this little celebration begin.</p>
+    <button class="btn" onclick="cutCake()">Cut The Cake 🎉</button>
+    <div id="cakeMessage" class="reveal">Yay! 🎊 May this birthday bring you a year full of laughter, blessings, and unforgettable memories. Happy Birthday! ❤️</div>
+  </section>
+
+  <section class="glass">
+    <h2 class="section-title">A Little Gift For You</h2>
+    <div id="gift" class="gift">🎁</div><br>
+    <button class="btn" onclick="openGift()">Open Your Gift 💗</button>
+    <div id="giftMessage" class="reveal">Your gift is a heartfelt wish: may you always be surrounded by people who value you, days that inspire you, and moments that make life magical. You are special. 🌷</div>
+  </section>
+
+  <section class="glass">
+    <h2 class="section-title">A Prayer From The Heart</h2>
+    <p class="prayer">May Allah bless you with happiness, good health, success, and peace. Ameen. 🤲</p>
+    <p class="message">May every sincere prayer of yours be answered in the most beautiful way.</p>
+  </section>
+
+  <footer class="signature">
+    MADE WITH LOVE
+    <strong>FROM ADNAN, Developed by Abu Baker</strong>
+    <div style="font-size:24px;margin-top:12px">A ♥ F</div>
+  </footer>
+</main>
+
+<script>
+function openSurprise(){
+  document.getElementById('intro').classList.add('hidden');
+  burst(45);
+  window.scrollTo({top:0,behavior:'smooth'});
+}
+function cutCake(){
+  document.getElementById('cakeMessage').classList.add('show');
+  burst(70);
+}
+function openGift(){
+  document.getElementById('gift').classList.add('open');
+  document.getElementById('gift').textContent='💝';
+  document.getElementById('giftMessage').classList.add('show');
+  burst(55);
+}
+function burst(count){
+  const symbols=['✨','💖','🌸','💕','⭐'];
+  for(let i=0;i<count;i++){
+    const el=document.createElement('span');
+    el.className='sparkle';el.textContent=symbols[Math.floor(Math.random()*symbols.length)];
+    el.style.left=(10+Math.random()*80)+'vw';el.style.top=(15+Math.random()*70)+'vh';
+    el.style.setProperty('--x',(Math.random()-.5)*220+'px');
+    el.style.setProperty('--y',(Math.random()-.5)*220+'px');
+    document.body.appendChild(el);setTimeout(()=>el.remove(),900);
+  }
+}
+setInterval(()=>{
+  const h=document.createElement('span');h.className='float-heart';
+  h.textContent=Math.random()>.5?'♡':'♥';
+  h.style.left=Math.random()*100+'vw';
+  h.style.animationDuration=(7+Math.random()*7)+'s';
+  h.style.fontSize=(14+Math.random()*24)+'px';
+  document.getElementById('hearts').appendChild(h);
+  setTimeout(()=>h.remove(),15000);
+},650);
+</script>
+</body>
+</html>
